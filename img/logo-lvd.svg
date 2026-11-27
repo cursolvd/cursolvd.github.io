@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18 -10 270 120" role="img" aria-labelledby="t">
+  <title id="t">LVD, Letramento em Visualização de Dados</title>
+  <g fill="#011f3c">
+    <rect x="2" y="20" width="12" height="66"/>
+    <polygon points="-6,22 8,0 22,22"/>
+    <rect x="8" y="80" width="42" height="12"/>
+    <polygon points="48,72 68,86 48,100"/>
+  </g>
+  <circle cx="8" cy="86" r="11" fill="#ffc000"/>
+  <polyline points="92,18 118,86 144,18" fill="none" stroke="#ffc000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="18" r="10" fill="#ffc000"/>
+  <circle cx="144" cy="18" r="10" fill="#ffc000"/>
+  <path d="M174 14 H198 A36 36 0 0 1 198 86 H174 Z" fill="none" stroke="#011f3c" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M198 14 A36 36 0 0 1 234 50" fill="none" stroke="#ffc000" stroke-width="12"/>
+</svg>
