@@ -255,3 +255,10 @@ p { margin: 0 0 1rem; }
 
 .rolagem { overflow-x: auto; }
 .rolagem .tabela { min-width: 40rem; }
+
+/* Páginas de materiais */
+.botao.desativado { background: var(--cor-faixa); color: var(--cor-suave); border: 1px dashed var(--cor-borda); cursor: not-allowed; }
+.ancoras ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 1.25rem 0 1rem; }
+.ancoras a { display: inline-block; padding: 0.25rem 0.8rem; border: 1px solid var(--azul); border-radius: 999px; text-decoration: none; color: var(--azul); font-size: 0.9rem; }
+.ancoras a:hover { background: var(--ouro); border-color: var(--ouro); }
+main h2[id] { scroll-margin-top: 1rem; }
