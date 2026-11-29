@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Datasets · Curso LVD</title>
-  <meta name="description" content="Datasets âncora do Curso LVD, prontos para análise, com fonte e descrição das variáveis.">
+  <meta name="description" content="Datasets âncora do Curso LVD, prontos para análise, com Leia-me, dados e dicionário de variáveis.">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -18,50 +18,105 @@
       <nav aria-label="Principal">
         <ul class="menu">
           <li><a href="index.html">Início</a></li>
-          <li><a href="docente.html">Docente</a></li>
+          <li><a href="docente.html" aria-current="page">Docente</a></li>
           <li><a href="estudante.html">Estudante</a></li>
-          <li><a href="datasets.html" aria-current="page">Datasets</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="conteudo">
-    <h1>Datasets âncora</h1>
-    <p class="subtitulo">Versões prontas para análise dos três conjuntos usados no curso. Não é necessário preparar os dados antes das atividades.</p>
+    <p class="trilha"><a href="docente.html">Docente</a> › Datasets</p>
+    <h1>Datasets</h1>
+    <p class="subtitulo">Três datasets prontos para análise, usados como temas-âncora do curso. Os grupos que não conseguem viabilizar um tema próprio a tempo do Encontro 1 podem escolher um deles, sem precisar preparar os dados.</p>
 
+    <div class="cartoes">
+      <section class="cartao" aria-labelledby="t-edu">
+        <h3 id="t-edu">Educação Superior no Norte</h3>
+        <p class="tema">Instituições de educação superior da região Norte, por estado, rede e organização acadêmica.</p>
+        <dl class="ficha">
+          <div><dt>Fonte</dt><dd>MEC, Dados Abertos (Censo da Educação Superior, Inep)</dd></div>
+          <div><dt>Período</dt><dd>Censo 2024</dd></div>
+          <div><dt>Tamanho</dt><dd>196 instituições, 16 colunas</dd></div>
+          <div><dt>Licença</dt><dd>[INSERIR LICENÇA]</dd></div>
+          <div><dt>Coleta</dt><dd>[INSERIR DATA]</dd></div>
+          <div><dt>Tratamento</dt><dd>Chave única criada e siglas em branco preenchidas.</dd></div>
+        </dl>
+        <p>A pasta reúne o Leia-me, os dados em CSV e o dicionário de variáveis em PDF.</p>
+        <a class="botao" href="https://drive.google.com/drive/folders/1zDg7mtaMjRVz1iqsRNEIQiqtJaeqJ-9P?usp=drive_link" target="_blank" rel="noopener" aria-label="Abrir a pasta Educacao_Superior_Norte no Google Drive (abre em nova aba)">Abrir pasta no Drive</a>
+      </section>
+      <section class="cartao" aria-labelledby="t-via">
+        <h3 id="t-via">Acidentes nas Rodovias Federais</h3>
+        <p class="tema">Acidentes registrados pela PRF, com local, causa, tipo, gravidade, condições da via e coordenadas.</p>
+        <dl class="ficha">
+          <div><dt>Fonte</dt><dd>Polícia Rodoviária Federal, Dados Abertos</dd></div>
+          <div><dt>Período</dt><dd>Janeiro a setembro de 2025</dd></div>
+          <div><dt>Tamanho</dt><dd>53.213 acidentes, 30 colunas</dd></div>
+          <div><dt>Licença</dt><dd>Dados abertos, sem restrição de uso (conforme a PRF)</dd></div>
+          <div><dt>Coleta</dt><dd>[INSERIR DATA]</dd></div>
+          <div><dt>Tratamento</dt><dd>Convertido para UTF-8 e valores múltiplos do traçado da via reorganizados.</dd></div>
+        </dl>
+        <p>A pasta reúne o Leia-me, os dados em CSV e o dicionário de variáveis em PDF.</p>
+        <a class="botao" href="https://drive.google.com/drive/folders/10_DNLAG2OFyj48nLtaFsrOzfiPy-sSPD?usp=drive_link" target="_blank" rel="noopener" aria-label="Abrir a pasta Acidentes_Rodovias_Federais no Google Drive (abre em nova aba)">Abrir pasta no Drive</a>
+      </section>
+      <section class="cartao" aria-labelledby="t-ene">
+        <h3 id="t-ene">Energia na Siderurgia</h3>
+        <p class="tema">Consumo de energia elétrica de uma siderúrgica, medido a cada 15 minutos, com qualidade de energia e emissões.</p>
+        <dl class="ficha">
+          <div><dt>Fonte</dt><dd>UCI Machine Learning Repository (Sathishkumar, Shin e Cho, 2021)</dd></div>
+          <div><dt>Período</dt><dd>Ano de 2018</dd></div>
+          <div><dt>Tamanho</dt><dd>35.040 medições, 11 colunas</dd></div>
+          <div><dt>Licença</dt><dd>CC BY 4.0</dd></div>
+          <div><dt>Coleta</dt><dd>29/11/2026</dd></div>
+          <div><dt>Tratamento</dt><dd>Colunas traduzidas, datas convertidas e leituras das 00:00 corrigidas.</dd></div>
+        </dl>
+        <p>A pasta reúne o Leia-me, os dados em CSV e o dicionário de variáveis em PDF.</p>
+        <a class="botao" href="https://drive.google.com/drive/folders/1pScPsdhr34TKoiS7OUmFvXrRUWryIwnL?usp=drive_link" target="_blank" rel="noopener" aria-label="Abrir a pasta Energia_Siderurgia no Google Drive (abre em nova aba)">Abrir pasta no Drive</a>
+      </section>
+    </div>
+
+    <h2 id="quadro-g1">Quadro G.1 Datasets âncora</h2>
+    <div class="rolagem" tabindex="0" role="region" aria-label="Quadro G.1, role para ver todas as colunas">
     <table class="tabela">
-      <caption class="sr-only" style="position:absolute;left:-999px">Datasets do curso, com fonte, período e arquivos</caption>
+      <caption class="sr-only" style="position:absolute;left:-999px">Quadro G.1 Datasets âncora, com tema, uso sugerido, domínio estável e termo de busca</caption>
       <thead>
-        <tr><th scope="col">Dataset</th><th scope="col">Fonte e período</th><th scope="col">Arquivos</th></tr>
+        <tr><th scope="col">Dataset</th><th scope="col">Tema e uso sugerido</th><th scope="col">Domínio estável</th><th scope="col">Termo de busca sugerido</th></tr>
       </thead>
       <tbody>
         <tr>
-          <th scope="row">PIM</th>
-          <td>[INSERIR FONTE, PERÍODO E DATA DE COLETA]</td>
-          <td><a href="#INSERIR-LINK">Dados</a> · <a href="#INSERIR-LINK">Dicionário</a></td>
+          <th scope="row">Educação Superior no Norte</th>
+          <td>Perfil das instituições de ensino superior da região: distribuição por estado, rede e organização acadêmica, e porte pelo número de docentes e de técnico-administrativos. Indicado para projetos sobre educação superior, gestão e políticas educacionais. Não traz cursos nem matrículas.</td>
+          <td>dadosabertos.mec.gov.br</td>
+          <td>“dados abertos MEC instituições de educação superior”</td>
         </tr>
         <tr>
-          <th scope="row">PRF</th>
-          <td>[INSERIR FONTE, PERÍODO E DATA DE COLETA]</td>
-          <td><a href="#INSERIR-LINK">Dados</a> · <a href="#INSERIR-LINK">Dicionário</a></td>
+          <th scope="row">Acidentes nas Rodovias Federais</th>
+          <td>Acidentes em rodovias federais, com local, causa, tipo, gravidade e condições da via. Indicado para projetos sobre segurança no trânsito ou infraestrutura viária.</td>
+          <td>gov.br/prf</td>
+          <td>“PRF dados abertos acidentes”</td>
         </tr>
         <tr>
-          <th scope="row">INEP</th>
-          <td>[INSERIR FONTE, PERÍODO E DATA DE COLETA]</td>
-          <td><a href="#INSERIR-LINK">Dados</a> · <a href="#INSERIR-LINK">Dicionário</a></td>
+          <th scope="row">Energia na Siderurgia</th>
+          <td>Consumo de energia elétrica de uma siderúrgica a cada 15 minutos, com fator de potência e emissões. Indicado para projetos sobre energia, eficiência energética e sustentabilidade industrial.</td>
+          <td>archive.ics.uci.edu</td>
+          <td>“UCI Steel Industry Energy Consumption”</td>
         </tr>
       </tbody>
     </table>
+    </div>
+    <p class="nota-fonte">Fonte: elaborado pelos autores (2026). Os domínios são estáveis, mas as páginas específicas mudam de lugar com frequência. Use o termo de busca em vez de memorizar uma URL e confirme o link atual na preparação de 48 horas antes de cada encontro.</p>
+
+    <h2>Outros temas</h2>
+    <p>O Polo Industrial de Manaus (Suframa), o consumo energético brasileiro (ANEEL/EPE) e a saúde pública no Amazonas (DataSUS) também podem ser oferecidos aos grupos, mas não contam com versão pré-tratada. Nesses casos, o grupo deve estar seguro para tratar os dados antes de escolhê-los.</p>
 
     <div class="aviso" role="note">
-      <p>Os dados são públicos e foram tratados apenas para uso didático. Ao reutilizá-los, cite a fonte original indicada na tabela e confira a licença de cada base antes de redistribuir.</p>
+      <p>Os dados são públicos e foram tratados apenas para uso didático. Cada dataset mantém os termos de uso da fonte original. Ao reutilizá-los, cite a fonte indicada em cada ficha e informe que o arquivo foi adaptado.</p>
     </div>
   </main>
 
   <footer class="rodape">
     <div class="interno">
-      <p>Como citar: [INSERIR REFERÊNCIA] · Licença: [INSERIR LICENÇA] · Contato: [INSERIR CONTATO]</p>
+      <p>Como citar: [INSERIR REFERÊNCIA] · Licença: CC BY-NC 4.0 (materiais do curso) · Contato: [INSERIR CONTATO]</p>
       <p>Versão do site: [INSERIR VERSÃO E DATA]</p>
     </div>
   </footer>
