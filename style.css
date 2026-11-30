@@ -263,13 +263,131 @@ p { margin: 0 0 1rem; }
 .ancoras a:hover { background: var(--ouro); border-color: var(--ouro); }
 main h2[id] { scroll-margin-top: 1rem; }
 
-/* Banner da página inicial */
-.faixa-banner{
-  background:
-    linear-gradient(90deg, rgba(1,31,60,.55) 0%, rgba(1,31,60,.25) 55%, rgba(1,31,60,0) 100%),
-    url("img/banner-lvd.webp") center / cover no-repeat, var(--azul);
-  min-height: 340px; display:flex; align-items:center;
+/* ===== Visual 2026-11-30: fontes, herói e página inicial ===== */
+@font-face{font-family:"Bebas Neue";src:url(fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Poppins";font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Poppins";font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Poppins";font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2) format("woff2");font-display:swap}
+:root{ --petroleo:#0b6d8e; --coral:#ee6c5b; --verde:#7fbf4a; --gelo:#f2f6f9; }
+body{ font-family:"Poppins",system-ui,sans-serif; }
+.titulo-bebas{ font-family:"Bebas Neue","Arial Narrow",sans-serif; font-weight:400; letter-spacing:.02em; text-transform:uppercase; }
+
+/* Herói */
+.heroi{ position:relative; color:#fff; background:
+  linear-gradient(90deg, rgba(1,31,60,.78) 0%, rgba(1,31,60,.45) 50%, rgba(1,31,60,0) 85%),
+  url("img/banner-lvd.webp") center / cover no-repeat, var(--azul);
+  padding: 4.2rem 0 6.2rem; }
+
+.heroi .sobre{ font-family:"Bebas Neue",sans-serif; color:var(--ouro); font-size:clamp(1.4rem,3.2vw,2.1rem); letter-spacing:.04em; line-height:1; margin:0 0 .25rem; }
+.heroi h1{ font-family:"Bebas Neue",sans-serif; font-weight:400; color:#fff; font-size:clamp(2.9rem,8vw,5.6rem); line-height:.95; letter-spacing:.01em; margin:0 0 1rem; text-transform:uppercase; }
+.heroi .lead{ font-size:clamp(1rem,1.6vw,1.2rem); color:#e8eef5; max-width:34rem; margin:0 0 1.6rem; line-height:1.55; }
+.heroi .acoes{ display:flex; flex-wrap:wrap; gap:.75rem; }
+.btn{ display:inline-block; padding:.8rem 1.5rem; border-radius:999px; font-weight:600; text-decoration:none; font-size:.98rem; border:2px solid transparent; }
+.btn-ouro{ background:var(--ouro); color:var(--azul); }
+.btn-ouro:hover{ background:#ffd24d; }
+.btn-claro{ border-color:#fff; color:#fff; }
+.btn-claro:hover{ background:#fff; color:var(--azul); }
+
+/* Números */
+.numeros{ position:relative; margin-top:-3.2rem; z-index:2; }
+.numeros ul{ list-style:none; margin:0 auto; padding:1.1rem 1.5rem; max-width:952px; background:#fff; border-radius:14px; box-shadow:0 10px 30px rgba(1,31,60,.18); display:grid; grid-template-columns:repeat(4,1fr); gap:.5rem; text-align:center; }
+.numeros li{ padding:.2rem .4rem; border-left:1px solid #e3e9ee; }
+.numeros li:first-child{ border-left:0 }
+.numeros strong{ display:block; font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:2.5rem; line-height:1; color:var(--petroleo); }
+.numeros span{ font-size:.85rem; color:#4a5a6a; }
+
+.bloco{ padding:3.2rem 0 0; }
+.bloco .interno{ max-width:952px; margin:0 auto; padding:0 1rem; }
+.sobrerotulo{ font-family:"Bebas Neue",sans-serif; color:var(--petroleo); letter-spacing:.12em; font-size:1.1rem; margin:0 0 .2rem; }
+.bloco h2{ font-family:"Bebas Neue",sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(1.9rem,4vw,2.6rem); letter-spacing:.015em; margin:0 0 .5rem; color:var(--azul); line-height:1.05; }
+.bloco .intro{ color:#4a5a6a; max-width:40rem; margin:0 0 1.6rem; }
+
+.competencias{ display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; list-style:none; padding:0; margin:0; }
+.comp{ background:#fff; border:1px solid #e3e9ee; border-radius:14px; padding:1.2rem 1.1rem 1.3rem; border-top:5px solid var(--cor); }
+.comp svg{ width:34px; height:34px; stroke:var(--cor); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; margin-bottom:.5rem; }
+.comp h3{ font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:1.6rem; letter-spacing:.03em; margin:0 0 .25rem; color:var(--azul); }
+.comp p{ margin:0; font-size:.9rem; color:#4a5a6a; line-height:1.5; }
+
+.faixa-clara{ background:var(--gelo); margin-top:3.2rem; padding-bottom:3.2rem; }
+.percurso{ display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; list-style:none; padding:0; margin:0 0 1.2rem; counter-reset:m; }
+.modulo{ background:#fff; border-radius:14px; padding:1.2rem; border:1px solid #dde6ec; position:relative; }
+.modulo .tag{ display:inline-block; font-family:"Bebas Neue",sans-serif; font-size:1.05rem; letter-spacing:.08em; background:var(--cor); color:#fff; padding:.1rem .7rem; border-radius:999px; margin-bottom:.5rem; }
+.modulo h3{ font-size:1.05rem; font-weight:600; margin:0 0 .3rem; color:var(--azul); }
+.modulo p{ margin:0; font-size:.88rem; color:#4a5a6a; }
+.entrega{ background:var(--azul); color:#fff; border-radius:14px; padding:1rem 1.3rem; display:flex; align-items:center; gap:1rem; }
+.entrega b{ color:var(--ouro); font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:1.5rem; letter-spacing:.05em; white-space:nowrap; }
+.entrega span{ font-size:.92rem; color:#dbe5ef; }
+
+.duas{ display:grid; grid-template-columns:repeat(2,1fr); gap:1.2rem; }
+.acesso{ border-radius:16px; padding:1.6rem; display:flex; flex-direction:column; gap:.4rem; }
+.acesso h3{ font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:1.9rem; letter-spacing:.03em; margin:0; }
+.acesso p{ margin:0 0 .8rem; font-size:.95rem; }
+.acesso .btn{ align-self:flex-start; margin-top:auto; }
+.acesso.est{ background:var(--ouro); color:var(--azul); }
+.acesso.est h3{ color:var(--azul) }
+.acesso.est .btn{ background:var(--azul); color:#fff; }
+.acesso.est .btn:hover{ background:#06365f }
+.acesso.doc{ background:#fff; border:2px solid var(--azul); color:#2b3a4a; }
+.acesso.doc h3{ color:var(--azul) }
+.acesso.doc .btn{ background:var(--azul); color:#fff; }
+
+.pesquisa{ background:var(--azul); color:#dbe5ef; margin-top:3.2rem; padding:2.4rem 0; }
+.pesquisa .interno{ max-width:952px; margin:0 auto; padding:0 1rem; display:grid; grid-template-columns:1.4fr 1fr; gap:2rem; align-items:center; }
+.pesquisa h2{ font-family:"Bebas Neue",sans-serif; font-weight:400; color:#fff; font-size:2rem; margin:0 0 .4rem; letter-spacing:.03em; text-transform:uppercase; }
+.pesquisa p{ margin:0; font-size:.92rem; line-height:1.6; }
+.pesquisa .aut{ border-left:3px solid var(--ouro); padding-left:1rem; font-size:.9rem; }
+.pesquisa .aut b{ color:#fff; font-weight:600 }
+@media (max-width:760px){
+  .heroi{ padding:2.6rem 0 5rem; background:linear-gradient(180deg, rgba(1,31,60,.82), rgba(1,31,60,.55)), url("img/banner-lvd.webp") 70% center / cover no-repeat, var(--azul); }
+  .numeros ul{ grid-template-columns:repeat(2,1fr); margin:0 1rem; }
+  .numeros li:nth-child(3){ border-left:0 }
+  .competencias,.percurso,.duas,.pesquisa .interno{ grid-template-columns:1fr; }
+  .entrega{ flex-direction:column; align-items:flex-start; gap:.3rem }
 }
-.faixa-banner .interno{ width:100%; }
-.sobretitulo{ display:block; color:var(--ouro); font-size:.95rem; letter-spacing:.14em; text-transform:uppercase; margin-bottom:.4rem; }
-@media (max-width: 700px){ .faixa-banner{ min-height: 400px; background-position: 30% center; } }
+.modulo .tag[data-ouro], .modulo.ouro .tag{ color:var(--azul); background:var(--ouro); }
+.percurso{ align-items:stretch; }
+/* alinhamento com a logo */
+.heroi .interno,.bloco .interno,.pesquisa .interno{ max-width:var(--largura); margin:0 auto; padding-left:1.25rem; padding-right:1.25rem; }
+.numeros ul{ max-width:calc(var(--largura) - 2.5rem); }
+/* Fatos do curso: faixa compacta dentro do banner */
+.numeros{ display:none; }
+.heroi{ padding:4rem 0 2.2rem; }
+.fatos{ list-style:none; margin:2.4rem 0 0; padding:.9rem 0 0; display:flex; flex-wrap:wrap; gap:.4rem 2rem; border-top:1px solid rgba(255,255,255,.28); max-width:42rem; font-size:.85rem; color:#d6e1ec; }
+.fatos strong{ font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:1.35rem; letter-spacing:.04em; color:var(--ouro); margin-right:.2rem; }
+@media (max-width:760px){ .heroi{ padding:2.4rem 0 1.8rem; } .fatos{ gap:.2rem 1.2rem; margin-top:1.6rem; font-size:.8rem; } }
+
+/* Faixa de título das páginas internas */
+.faixa h1{ font-family:"Bebas Neue",sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.02em; font-size:clamp(2.2rem,5vw,3.2rem); line-height:1.02; }
+.faixa .interno{ border-left:0; }
+.faixa{ border-bottom:0; }
+.fatos li{ white-space:nowrap; }
+@media (min-width:1100px){ .fatos{ max-width:none; flex-wrap:nowrap; } }
+
+/* Títulos das páginas internas (mesma família da página inicial) */
+main > h1, main h1{ font-family:"Bebas Neue",sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.02em; font-size:clamp(2.3rem,5vw,3.1rem); line-height:1; position:relative; padding-top:1rem; margin-bottom:.6rem; }
+main h1::before{ content:""; position:absolute; top:0; left:0; width:3.5rem; height:4px; background:var(--ouro); }
+main h2{ font-family:"Bebas Neue",sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.02em; font-size:clamp(1.7rem,3.4vw,2.1rem); line-height:1.1; }
+.bloco h2, .pesquisa h2{ font-size:clamp(1.9rem,4vw,2.6rem); }
+.heroi h1{ padding-top:0; } .heroi h1::before{ display:none; }
+.cartoes.quatro{ grid-template-columns:repeat(2,1fr); }
+@media (max-width:640px){ .cartoes.quatro{ grid-template-columns:1fr; } }
+
+/* Autores */
+.pesquisa .interno{ display:block; }
+.pesquisa{ padding:3rem 0 3.2rem; }
+.pesq-texto{ max-width:44rem; margin-bottom:2rem; }
+.sobrerotulo.claro{ color:var(--ouro); }
+.autores{ display:grid; grid-template-columns:repeat(2,1fr); gap:1.2rem; }
+.autor{ display:flex; gap:1.2rem; align-items:flex-start; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:1.3rem; }
+.autor .foto{ flex:0 0 7.5rem; width:7.5rem; height:7.5rem; border-radius:50%; overflow:hidden; border:3px solid var(--ouro); background:radial-gradient(circle at 50% 30%, #1d7fa3 0%, var(--petroleo) 45%, #06476a 100%); }
+.autor .foto img{ display:block; width:100%; height:100%; object-fit:cover; object-position:center bottom; }
+.autor h3{ font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:1.55rem; letter-spacing:.03em; color:#fff; margin:0; line-height:1.1; }
+.autor .papel{ color:var(--ouro); font-size:.8rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin:.15rem 0 .5rem; }
+.autor p{ font-size:.86rem; line-height:1.55; margin:0 0 .5rem; }
+.autor .email{ color:#cfe3f1; font-size:.84rem; word-break:break-all; }
+.autor .email:hover{ color:var(--ouro); }
+@media (max-width:900px){ .autores{ grid-template-columns:1fr; } }
+@media (max-width:480px){ .autor{ flex-direction:column; align-items:center; text-align:center; } }
+/* Rodapé */
+.rodape .interno p:first-child{ flex-basis:100%; }
+.rodape a{ color:inherit; }

@@ -25,47 +25,108 @@
     </div>
   </header>
 
-  <div class="faixa faixa-banner">
+  <section class="heroi">
     <div class="interno">
-      <h1><span class="sobretitulo">Curso de</span> Letramento em Visualização de Dados</h1>
-      <p class="subtitulo">Aprenda a ler, interpretar, criar e comunicar com gráficos e dashboards. Conheça o curso e acesse os materiais.</p>
-      <ul class="etiquetas" aria-label="Características do curso">
-        <li>38 horas</li>
-        <li>8 encontros presenciais</li>
-        <li>3 módulos</li>
-        <li>Power BI</li>
+      <p class="sobre">Curso de Letramento em</p>
+      <h1>Visualização de Dados</h1>
+      <p class="lead">Aprenda a ler, interpretar, criar e comunicar com gráficos e dashboards. Conheça o curso e acesse os materiais.</p>
+      <div class="acoes">
+        <a class="btn btn-ouro" href="estudante.html">Sou estudante</a>
+        <a class="btn btn-claro" href="docente.html">Vou aplicar o curso</a>
+      </div>
+      <ul class="fatos" aria-label="O curso em números">
+        <li><strong>38</strong> horas de curso</li>
+        <li><strong>8</strong> encontros presenciais</li>
+        <li><strong>3</strong> módulos</li>
+        <li><strong>Power BI</strong> como ferramenta</li>
       </ul>
     </div>
-  </div>
+  </section>
 
-  <main id="conteudo">
-    <h2 style="margin-top:0">Por onde começar</h2>
-    <div class="cartoes">
-      <section class="cartao" aria-labelledby="t-docente">
-        <h3 id="t-docente">Para o professor</h3>
-        <p>Caderno de Orientação Docente, materiais por encontro, roteiros, apêndices editáveis e datasets.</p>
-        <a class="botao" href="docente.html">Acessar materiais</a>
-      </section>
-      <section class="cartao" aria-labelledby="t-estudante">
-        <h3 id="t-estudante">Para o estudante</h3>
-        <p>Caderno de Práticas e Conceitos, entregue pelo professor da turma.</p>
-        <a class="botao" href="estudante.html">Acessar materiais</a>
-      </section>
-    </div>
+  <main id="conteudo" style="padding:0;max-width:none">
+    <section class="bloco">
+      <div class="interno">
+        <p class="sobrerotulo">O que você vai desenvolver</p>
+        <h2>Quatro competências para lidar com dados</h2>
+        <p class="intro">O curso não forma especialistas em uma ferramenta. O Power BI é o meio para praticar o raciocínio analítico com dados reais.</p>
+        <ul class="competencias">
+          <li class="comp" style="--cor:var(--petroleo)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg><h3>Ler</h3><p>Identificar o que um gráfico mostra e como foi construído.</p></li>
+          <li class="comp" style="--cor:var(--ouro)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><h3>Interpretar</h3><p>Inferir, questionar e reconhecer distorções nas visualizações.</p></li>
+          <li class="comp" style="--cor:var(--coral)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Criar</h3><p>Escolher o gráfico adequado e construir um dashboard.</p></li>
+          <li class="comp" style="--cor:var(--verde)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><h3>Comunicar</h3><p>Apresentar os resultados com clareza e responsabilidade ética.</p></li>
+        </ul>
+      </div>
+    </section>
 
-    <h2>Sobre o curso</h2>
-    <p>O curso desenvolve competências de Letramento em Visualização de Dados: ler, interpretar, selecionar, criar e comunicar com gráficos e painéis. O objetivo não é formar especialistas em uma ferramenta, e o Power BI é usado como meio para a prática analítica.</p>
-    <p>São 38 horas, sendo 24 presenciais, em 8 encontros de 3 horas, e 14 em atividades assíncronas. A organização em três módulos combina o ciclo de aprendizagem experiencial de Kolb, a aprendizagem baseada em projetos e a sala de aula invertida.</p>
-    <p>O material foi elaborado como Produto Educacional de um Doutorado Profissional em Ensino Tecnológico. O curso foi desenvolvido e aplicado com estudantes de Engenharia, e os materiais podem ser usados por professores de Estatística, Engenharia, Computação e Design.</p>
+    <section class="faixa-clara bloco">
+      <div class="interno">
+        <p class="sobrerotulo">Como o curso acontece</p>
+        <h2>Três módulos, oito encontros, um dashboard</h2>
+        <p class="intro">Cada grupo parte de uma questão e de dados reais, constrói o dashboard ao longo do curso e o apresenta no último encontro.</p>
+        <ol class="percurso">
+          <li class="modulo" style="--cor:var(--petroleo)"><span class="tag">Módulo I</span><h3>Leitura e Interpretação</h3><p>Encontros 1 e 2. Análise crítica de gráficos e Plano Analítico.</p></li>
+          <li class="modulo ouro" style="--cor:var(--ouro)"><span class="tag">Módulo II</span><h3>Seleção e Criação</h3><p>Encontros 3 a 5. Design, escolha de gráficos e construção no Power BI.</p></li>
+          <li class="modulo" style="--cor:var(--coral)"><span class="tag">Módulo III</span><h3>Comunicação e Apresentação</h3><p>Encontros 6 a 8. Storytelling, ética, refinamento e apresentação final.</p></li>
+        </ol>
+        <div class="entrega"><b>Produto final</b><span>Dashboard do grupo, apresentado em dez minutos no Encontro 8.</span></div>
+      </div>
+    </section>
 
-    <h2>Como usar este site</h2>
-    <p>O professor encontra na página <a href="docente.html">Docente</a> o caderno principal, os materiais de cada encontro, os roteiros, os apêndices que pode adaptar à turma e os datasets. Os estudantes recebem o endereço da página <a href="estudante.html">Estudante</a> ou o QR Code do material impresso. Cada arquivo indica a versão e a data de atualização.</p>
+    <section class="bloco">
+      <div class="interno">
+        <p class="sobrerotulo">Por onde começar</p>
+        <h2>Escolha o seu caminho</h2>
+        <div class="duas" style="margin-top:1.2rem">
+          <section class="acesso est" aria-labelledby="t-est">
+            <h3 id="t-est">Para o estudante</h3>
+            <p>Caderno de Práticas e Conceitos, com os conceitos e as práticas de cada encontro. O professor da turma indica como acessar.</p>
+            <a class="btn" href="estudante.html">Acessar materiais</a>
+          </section>
+          <section class="acesso doc" aria-labelledby="t-doc">
+            <h3 id="t-doc">Para quem aplica o curso</h3>
+            <p>Caderno de Orientação Docente, materiais por encontro, roteiros, apêndices editáveis e datasets para mediar a turma.</p>
+            <a class="btn" href="docente.html">Acessar materiais</a>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="pesquisa" id="autores">
+      <div class="interno">
+        <div class="pesq-texto">
+          <p class="sobrerotulo claro">Sobre a pesquisa</p>
+          <h2>Quem desenvolveu o curso</h2>
+          <p>O curso é o Produto Educacional de um Doutorado Profissional em Ensino Tecnológico. Foi desenvolvido e aplicado com estudantes de Engenharia, e pode ser adotado por professores de Estatística, Engenharia, Computação e Design.</p>
+        </div>
+        <div class="autores">
+          <article class="autor">
+            <div class="foto"><img src="img/autor-felicien.webp" alt="Retrato de Felicien Gonçalves Vásquez" width="520" height="520" loading="lazy"></div>
+            <div class="autor-texto">
+              <h3>Felicien Gonçalves Vásquez</h3>
+              <p class="papel">Autor</p>
+              <p>Doutorando em Ensino Tecnológico pelo Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM), bacharel em Estatística pela Universidade Federal do Amazonas. Participa do Grupo de Investigação sobre Recursos e Práticas de Ensino (GIRPEN) do IFAM.</p>
+              <a class="email" href="mailto:fgvasquez@uea.edu.br">fgvasquez@uea.edu.br</a>
+            </div>
+          </article>
+          <article class="autor">
+            <div class="foto"><img src="img/autor-andrea.webp" alt="Retrato de Andréa Pereira Mendonça" width="520" height="520" loading="lazy"></div>
+            <div class="autor-texto">
+              <h3>Andréa Pereira Mendonça</h3>
+              <p class="papel">Orientadora</p>
+              <p>Doutora em Ciência da Computação, professora titular do Instituto Federal do Amazonas (IFAM) e pesquisadora da área do Ensino, com atuação no Programa de Pós-Graduação em Ensino Tecnológico (PPGET), no qual é também líder do grupo de pesquisa Investigação sobre Recursos e Práticas de Ensino (GIRPEN). Na graduação, atua no Curso Superior de Tecnologia em Análise de Sistemas.</p>
+              <a class="email" href="mailto:andrea.mendonca@ifam.edu.br">andrea.mendonca@ifam.edu.br</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="rodape">
     <div class="interno">
-      <p>Como citar: [INSERIR REFERÊNCIA] · Licença: CC BY-NC 4.0 · Contato: [INSERIR CONTATO]</p>
-      <p>Versão do site: [INSERIR VERSÃO E DATA]</p>
+      <p>Como citar: VÁSQUEZ, F. G.; MENDONÇA, A. P. <strong>Curso de Letramento em Visualização de Dados</strong>: Produto Educacional. Manaus: IFAM, 2026. Disponível em: cursolvd.github.io.</p>
+      <p>Licença: CC BY-NC 4.0 · Contato: <a href="mailto:fgvasquez@uea.edu.br">fgvasquez@uea.edu.br</a> · <a href="mailto:andrea.mendonca@ifam.edu.br">andrea.mendonca@ifam.edu.br</a></p>
+      <p>Versão 1 · 30/11/2026</p>
     </div>
   </footer>
 </body>
