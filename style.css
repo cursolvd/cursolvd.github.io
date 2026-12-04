@@ -560,3 +560,4 @@ a.enc-pasta:hover .abrir{ background:#0b3a66; }
 .enc-pasta.vazia .abrir{ background:#fff; color:var(--azul); border:1.5px solid var(--azul); }
 a.enc-pasta.vazia:hover .abrir{ background:var(--azul); color:#fff; }
 
+.nota-fecho{ text-align:center; max-width:46rem; margin:1.6rem auto 0; font-size:1rem; }
