@@ -29,7 +29,7 @@
     <div class="interno">
       <p class="sobre">Curso de Letramento em</p>
       <h1>Visualização de Dados</h1>
-      <p class="lead">Aprenda a ler, interpretar, criar e comunicar com gráficos e dashboards. Conheça o curso e acesse os materiais.</p>
+      <p class="lead">Aprenda a ler, interpretar, selecionar, criar e comunicar com gráficos e dashboards. Conheça o curso e acesse os materiais.</p>
       <div class="acoes">
         <a class="btn btn-ouro" href="estudante.html">Sou estudante</a>
         <a class="btn btn-claro" href="docente.html">Vou aplicar o curso</a>
@@ -44,31 +44,95 @@
   </section>
 
   <main id="conteudo" style="padding:0;max-width:none">
-    <section class="bloco">
+    <section class="bloco" aria-labelledby="t-construir">
       <div class="interno">
-        <p class="sobrerotulo">O que você vai desenvolver</p>
-        <h2>Quatro competências para lidar com dados</h2>
-        <p class="intro">O curso não forma especialistas em uma ferramenta. O Power BI é o meio para praticar o raciocínio analítico com dados reais.</p>
-        <ul class="competencias">
-          <li class="comp" style="--cor:var(--petroleo)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg><h3>Ler</h3><p>Identificar o que um gráfico mostra e como foi construído.</p></li>
-          <li class="comp" style="--cor:var(--ouro)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><h3>Interpretar</h3><p>Inferir, questionar e reconhecer distorções nas visualizações.</p></li>
-          <li class="comp" style="--cor:var(--coral)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Criar</h3><p>Escolher o gráfico adequado e construir um dashboard.</p></li>
-          <li class="comp" style="--cor:var(--verde)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><h3>Comunicar</h3><p>Apresentar os resultados com clareza e responsabilidade ética.</p></li>
-        </ul>
+        <p class="sobrerotulo">Produto final do curso</p>
+        <h2 id="t-construir">O que você vai construir?</h2>
+        <p class="intro">Cada grupo parte de uma questão e de dados reais, constrói um dashboard no Power BI ao longo do curso e o apresenta em dez minutos no último encontro.</p>
+        <div class="construir">
+          <div>
+            <ol class="marcos">
+              <li><b>Encontros 1 e 2</b><span>Tema, questão e Plano Analítico do grupo.</span></li>
+              <li><b>Encontros 3 a 5</b><span>Escolha dos gráficos e construção do dashboard no Power BI.</span></li>
+              <li><b>Encontro 6</b><span>Esboço narrativo: o que o dashboard conta e para quem.</span></li>
+              <li><b>Encontro 7</b><span>Refinamento do dashboard e ensaio da apresentação.</span></li>
+              <li><b>Encontro 8</b><span>Apresentação de dez minutos e avaliação do dashboard por rubrica.</span></li>
+            </ol>
+            <p class="nota-final">O Power BI é o meio. O que o curso desenvolve é o raciocínio analítico com dados reais.</p>
+          </div>
+          <figure class="mock">
+            <svg viewBox="0 0 520 340" role="img" aria-labelledby="mk-t mk-d" xmlns="http://www.w3.org/2000/svg">
+              <title id="mk-t">Esboço ilustrativo de um dashboard</title>
+              <desc id="mk-d">Painel com três filtros, três indicadores, um gráfico de barras, um gráfico de linhas e um gráfico de rosca, desenhados apenas como forma, sem dados reais.</desc>
+              <rect width="520" height="340" rx="14" fill="#f2f6f9"/>
+              <rect width="520" height="44" rx="14" fill="#011f3c"/><rect y="30" width="520" height="14" fill="#011f3c"/>
+              <rect x="18" y="13" width="6" height="18" rx="2" fill="#ffc000"/>
+              <rect x="34" y="16" width="150" height="12" rx="3" fill="#ffffff" opacity=".88"/>
+              <rect x="338" y="12" width="52" height="20" rx="10" fill="#0b6d8e"/>
+              <rect x="396" y="12" width="52" height="20" rx="10" fill="#0b6d8e" opacity=".55"/>
+              <rect x="454" y="12" width="52" height="20" rx="10" fill="#0b6d8e" opacity=".55"/>
+              <g fill="#ffffff" stroke="#dde6ec">
+                <rect x="16" y="58" width="152" height="62" rx="10"/><rect x="184" y="58" width="152" height="62" rx="10"/><rect x="352" y="58" width="152" height="62" rx="10"/>
+              </g>
+              <g fill="#c4d1db"><rect x="30" y="72" width="62" height="7" rx="3"/><rect x="198" y="72" width="62" height="7" rx="3"/><rect x="366" y="72" width="62" height="7" rx="3"/></g>
+              <g fill="#011f3c"><rect x="30" y="90" width="82" height="18" rx="4"/><rect x="198" y="90" width="82" height="18" rx="4"/><rect x="366" y="90" width="82" height="18" rx="4"/></g>
+              <rect x="124" y="94" width="30" height="10" rx="3" fill="#0b6d8e"/><rect x="292" y="94" width="30" height="10" rx="3" fill="#ffc000"/><rect x="460" y="94" width="30" height="10" rx="3" fill="#ee6c5b"/>
+              <rect x="16" y="134" width="240" height="190" rx="10" fill="#ffffff" stroke="#dde6ec"/>
+              <rect x="30" y="148" width="112" height="8" rx="3" fill="#c4d1db"/>
+              <line x1="30" y1="302" x2="242" y2="302" stroke="#c4d1db" stroke-width="2"/>
+              <g fill="#0b6d8e">
+                <rect x="40" y="242" width="24" height="60" rx="4"/><rect x="74" y="216" width="24" height="86" rx="4"/><rect x="108" y="232" width="24" height="70" rx="4"/>
+                <rect x="142" y="192" width="24" height="110" rx="4"/><rect x="176" y="210" width="24" height="92" rx="4"/>
+              </g>
+              <rect x="210" y="174" width="24" height="128" rx="4" fill="#ffc000"/>
+              <rect x="268" y="134" width="236" height="90" rx="10" fill="#ffffff" stroke="#dde6ec"/>
+              <rect x="282" y="148" width="96" height="8" rx="3" fill="#c4d1db"/>
+              <polygon points="284,212 320,196 356,204 392,182 428,188 464,166 490,170 490,212" fill="#0b6d8e" opacity=".12"/>
+              <polyline points="284,208 320,192 356,200 392,178 428,184 464,162 490,166" fill="none" stroke="#0b6d8e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+              <rect x="268" y="234" width="236" height="90" rx="10" fill="#ffffff" stroke="#dde6ec"/>
+              <g transform="rotate(-90 330 284)" fill="none" stroke-width="16">
+                <circle cx="330" cy="284" r="24" stroke="#0b6d8e" stroke-dasharray="70 80.8" stroke-dashoffset="0"/>
+                <circle cx="330" cy="284" r="24" stroke="#ffc000" stroke-dasharray="40 110.8" stroke-dashoffset="-70"/>
+                <circle cx="330" cy="284" r="24" stroke="#ee6c5b" stroke-dasharray="40.8 110" stroke-dashoffset="-110"/>
+              </g>
+              <g><rect x="384" y="260" width="10" height="10" rx="2" fill="#0b6d8e"/><rect x="402" y="262" width="70" height="6" rx="3" fill="#c4d1db"/>
+                 <rect x="384" y="282" width="10" height="10" rx="2" fill="#ffc000"/><rect x="402" y="284" width="54" height="6" rx="3" fill="#c4d1db"/>
+                 <rect x="384" y="304" width="10" height="10" rx="2" fill="#ee6c5b"/><rect x="402" y="306" width="62" height="6" rx="3" fill="#c4d1db"/></g>
+            </svg>
+            <figcaption>Ilustração esquemática de um dashboard. Não representa dados reais.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="faixa-clara bloco">
+    <section class="faixa-clara bloco" aria-labelledby="t-habilidades">
       <div class="interno">
-        <p class="sobrerotulo">Como o curso acontece</p>
-        <h2>Três módulos, oito encontros, um dashboard</h2>
-        <p class="intro">Cada grupo parte de uma questão e de dados reais, constrói o dashboard ao longo do curso e o apresenta no último encontro.</p>
-        <ol class="percurso">
-          <li class="modulo" style="--cor:var(--petroleo)"><span class="tag">Módulo I</span><h3>Leitura e Interpretação</h3><p>Encontros 1 e 2. Análise crítica de gráficos e Plano Analítico.</p></li>
-          <li class="modulo ouro" style="--cor:var(--ouro)"><span class="tag">Módulo II</span><h3>Seleção e Criação</h3><p>Encontros 3 a 5. Design, escolha de gráficos e construção no Power BI.</p></li>
-          <li class="modulo" style="--cor:var(--coral)"><span class="tag">Módulo III</span><h3>Comunicação e Apresentação</h3><p>Encontros 6 a 8. Storytelling, ética, refinamento e apresentação final.</p></li>
+        <p class="sobrerotulo">O que você vai desenvolver</p>
+        <h2 id="t-habilidades">Cinco habilidades, três módulos</h2>
+        <p class="intro">O curso percorre o caminho de quem trabalha com dados visuais, do gráfico que alguém já fez ao dashboard que você constrói e apresenta. Cada módulo desenvolve as habilidades na ordem em que elas se apoiam.</p>
+        <ol class="trilha-lvd">
+          <li class="grupo" style="--cor:var(--petroleo)">
+            <ul class="habs">
+              <li class="hab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg><h3>Ler</h3><p>Identificar o que um gráfico mostra e como foi construído.</p></li>
+              <li class="hab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><h3>Interpretar</h3><p>Reconhecer padrões, tendências e anomalias e extrair significado dos dados.</p></li>
+            </ul>
+            <div class="grupo-rodape"><span class="tag">Módulo I</span><strong>Leitura e Interpretação</strong><span>Encontros 1 e 2. Análise crítica de gráficos e Plano Analítico.</span></div>
+          </li>
+          <li class="grupo ouro" style="--cor:var(--ouro)">
+            <ul class="habs">
+              <li class="hab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12.5l3 3 5-6"/></svg><h3>Selecionar</h3><p>Escolher a visualização mais adequada à pergunta, aos dados e ao público.</p></li>
+              <li class="hab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Criar</h3><p>Construir gráficos e dashboards com princípios técnicos, estéticos e de acessibilidade.</p></li>
+            </ul>
+            <div class="grupo-rodape"><span class="tag">Módulo II</span><strong>Seleção e Criação</strong><span>Encontros 3 a 5. Design, escolha de gráficos e construção no Power BI.</span></div>
+          </li>
+          <li class="grupo" style="--cor:var(--coral)">
+            <ul class="habs">
+              <li class="hab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><h3>Comunicar</h3><p>Traduzir dados em narrativas visuais claras e éticas, adaptadas ao público.</p></li>
+            </ul>
+            <div class="grupo-rodape"><span class="tag">Módulo III</span><strong>Comunicação e Apresentação</strong><span>Encontros 6 a 8. Storytelling, ética, refinamento e apresentação final.</span></div>
+          </li>
         </ol>
-        <div class="entrega"><b>Produto final</b><span>Dashboard do grupo, apresentado em dez minutos no Encontro 8.</span></div>
+        <p class="regra-progressao">As habilidades são progressivas: ler antes de interpretar, interpretar antes de selecionar, selecionar antes de criar e criar antes de comunicar.</p>
       </div>
     </section>
 

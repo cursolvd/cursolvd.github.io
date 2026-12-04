@@ -395,3 +395,87 @@ main h2{ font-family:"Bebas Neue",sans-serif; font-weight:400; text-transform:up
 /* Atalhos para instrumentos */
 .selo{ display:inline-block; font-size:.68rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--azul); background:#fff3c4; border:1px solid #f0cf6a; border-radius:999px; padding:.05rem .55rem; margin-left:.35rem; vertical-align:middle; }
 .nota-atalho{ background:var(--cor-faixa); border-left:4px solid var(--ouro); border-radius:0 8px 8px 0; padding:.8rem 1rem; font-size:.92rem; margin:1rem 0 1.2rem; }
+
+/* ===== Reorganização 2026-12-04: início, encontros e avaliação ===== */
+/* Início: produto final */
+.construir{ display:grid; grid-template-columns:1.05fr 1fr; gap:2.2rem; align-items:center; }
+.marcos{ list-style:none; margin:0 0 1rem; padding:0; counter-reset:mc; }
+.marcos li{ position:relative; padding:0 0 .95rem 2.7rem; }
+.marcos li::before{ counter-increment:mc; content:counter(mc); position:absolute; left:0; top:0; width:1.85rem; height:1.85rem; border-radius:50%; background:var(--azul); color:var(--ouro); font-family:"Bebas Neue",sans-serif; font-size:1.15rem; line-height:1; display:grid; place-items:center; }
+.marcos li::after{ content:""; position:absolute; left:.9rem; top:2rem; bottom:.1rem; width:2px; background:#d5dfe7; }
+.marcos li:last-child{ padding-bottom:0; }
+.marcos li:last-child::after{ display:none; }
+.marcos b{ display:block; color:var(--azul); font-weight:600; font-size:.95rem; line-height:1.35; }
+.marcos span{ display:block; font-size:.88rem; color:#4a5a6a; line-height:1.5; }
+.mock{ margin:0; }
+.mock svg{ display:block; width:100%; height:auto; border-radius:14px; box-shadow:0 10px 30px rgba(1,31,60,.16); }
+.mock figcaption{ font-size:.8rem; color:var(--cor-suave); margin-top:.6rem; text-align:center; }
+.nota-final{ font-size:.9rem; color:#4a5a6a; margin:1.1rem 0 0; }
+
+/* Início: cinco habilidades em três módulos */
+.trilha-lvd{ display:grid; grid-template-columns:1.6fr 1.6fr 1fr; grid-template-rows:auto auto; gap:0 1rem; list-style:none; padding:0; margin:0; counter-reset:h; }
+.grupo{ background:#fff; border:1px solid #dde6ec; border-top:5px solid var(--cor); border-radius:14px; display:grid; grid-row:span 2; grid-template-rows:subgrid; overflow:hidden; }
+.habs{ list-style:none; margin:0; padding:1.1rem 1rem 1rem; display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:1rem; }
+.hab{ position:relative; }
+.hab svg{ width:34px; height:34px; stroke:var(--cor); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; margin-bottom:.4rem; display:block; }
+.hab h3{ font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:1.55rem; letter-spacing:.03em; margin:0 0 .2rem; color:var(--azul); }
+.hab p{ margin:0; font-size:.86rem; color:#4a5a6a; line-height:1.5; }
+.grupo-rodape{ background:var(--gelo); border-top:1px solid #dde6ec; padding:.75rem 1rem .9rem; }
+.grupo-rodape .tag{ display:inline-block; font-family:"Bebas Neue",sans-serif; font-size:1.05rem; letter-spacing:.08em; background:var(--cor); color:#fff; padding:.05rem .7rem; border-radius:999px; margin-bottom:.35rem; }
+.grupo.ouro .grupo-rodape .tag{ color:var(--azul); }
+.grupo-rodape strong{ display:block; font-size:.95rem; color:var(--azul); font-weight:600; line-height:1.3; }
+.grupo-rodape span{ display:block; font-size:.84rem; color:#4a5a6a; line-height:1.45; margin-top:.15rem; }
+.regra-progressao{ font-size:.9rem; color:#4a5a6a; margin:1.1rem 0 0; max-width:46rem; }
+@media (max-width:760px){
+  .construir{ grid-template-columns:1fr; }
+  .trilha-lvd{ grid-template-columns:1fr; gap:1rem; }
+  .habs{ grid-auto-flow:row; }
+}
+
+/* Materiais por encontro */
+.guia{ display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; margin:1.2rem 0 .4rem; }
+.guia > div{ background:var(--cor-faixa); border-top:3px solid var(--ouro); border-radius:0 0 8px 8px; padding:.7rem .9rem; font-size:.9rem; line-height:1.5; }
+.guia strong{ display:block; color:var(--azul); font-size:.95rem; }
+.ancoras.por-modulo a{ display:inline-flex; align-items:center; gap:.45rem; }
+.ancoras.por-modulo a::before{ content:""; width:.65rem; height:.65rem; border-radius:50%; background:var(--cor, var(--azul)); flex:0 0 auto; }
+.encontro{ margin-top:2.4rem; padding-top:.2rem; border-top:1px solid var(--cor-borda); }
+.encontro-topo{ display:flex; align-items:center; gap:.9rem; margin:1rem 0 .3rem; }
+.encontro-topo .num{ flex:0 0 2.8rem; height:2.8rem; border-radius:50%; background:var(--cor); color:#fff; font-family:"Bebas Neue",sans-serif; font-size:1.7rem; line-height:1; display:grid; place-items:center; }
+.encontro.ouro .encontro-topo .num{ color:var(--azul); }
+.encontro-topo h2{ margin:0; }
+.encontro-topo .modulo-nome{ margin:0; font-size:.85rem; color:var(--cor-suave); }
+.encontro .intro-secao{ color:var(--cor-suave); margin:.3rem 0 .4rem; }
+.rotulo{ font-size:.78rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--cor-suave); margin:1.1rem 0 .1rem; }
+.instrumentos{ list-style:none; margin:0; padding:0; border-top:1px solid var(--cor-borda); }
+.instrumentos li{ display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.2rem 1.5rem; padding:.7rem 0; border-bottom:1px solid var(--cor-borda); }
+.instrumentos .descricao{ flex:1 1 20rem; }
+.instrumentos .nome{ font-weight:600; color:var(--azul); text-decoration-thickness:1px; text-underline-offset:3px; }
+.instrumentos .nome:hover{ color:var(--cor-link); }
+.instrumentos .descricao span.txt{ display:block; color:var(--cor-suave); font-size:.9rem; line-height:1.5; }
+.fmt{ display:inline-block; font-size:.66rem; font-weight:600; letter-spacing:.06em; color:var(--cor-suave); border:1px solid var(--cor-borda); border-radius:4px; padding:0 .35rem; margin-left:.4rem; vertical-align:.12em; white-space:nowrap; }
+a.baixar{ font-size:.9rem; white-space:nowrap; }
+a.baixar::before{ content:"\2193\00a0"; }
+.pasta{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem 1.5rem; background:var(--gelo); border-left:4px solid var(--cor, var(--azul)); border-radius:0 8px 8px 0; padding:.85rem 1.1rem; }
+.pasta p{ margin:0; flex:1 1 20rem; font-size:.92rem; color:#33475b; }
+@media (max-width:760px){ .guia{ grid-template-columns:1fr; } }
+
+/* Avaliação */
+.resumo-av{ display:grid; grid-template-columns:repeat(4,1fr); gap:.8rem; margin:1.4rem 0 .5rem; }
+.resumo-av > div{ background:var(--cor-faixa); border-top:4px solid var(--ouro); border-radius:0 0 10px 10px; padding:.8rem 1rem; font-size:.9rem; line-height:1.45; }
+.resumo-av small{ display:block; font-size:.72rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--cor-suave); margin-bottom:.2rem; }
+.resumo-av b{ color:var(--azul); font-weight:600; }
+.resumo-av a{ word-break:break-all; font-weight:600; }
+.sec-av{ border-radius:14px; padding:1.4rem 1.5rem 1.5rem; margin:2rem 0 0; }
+.sec-av h2{ margin-top:.4rem; }
+.sec-av.avaliar{ border:2px solid var(--azul); border-left:8px solid var(--ouro); background:#fff; }
+.sec-av.consulta{ background:var(--gelo); border:1px solid #dde6ec; }
+.selo-av{ display:inline-block; font-size:.72rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; border-radius:999px; padding:.1rem .8rem; }
+.avaliar .selo-av{ background:var(--ouro); color:var(--azul); }
+.consulta .selo-av{ background:#fff; color:var(--cor-suave); border:1px solid #c9d6e0; }
+.sec-av .marcos{ margin-top:.6rem; }
+.sec-av .instrumentos{ background:transparent; }
+.consulta .instrumentos, .consulta .instrumentos li{ border-color:#cbd8e2; }
+.por-email{ display:inline-block; font-size:.78rem; font-weight:600; color:var(--azul); background:#fff3c4; border:1px solid #f0cf6a; border-radius:999px; padding:.15rem .8rem; white-space:nowrap; }
+.em-breve{ font-size:.85rem; color:var(--cor-suave); border:1px dashed var(--cor-borda); border-radius:8px; padding:.2rem .7rem; white-space:nowrap; }
+@media (max-width:900px){ .resumo-av{ grid-template-columns:1fr 1fr; } }
+@media (max-width:520px){ .resumo-av{ grid-template-columns:1fr; } }
