@@ -453,29 +453,32 @@ a.enc-pasta.vazia:hover .abrir{ background:var(--azul); color:#fff; }
 .pagina-inicial{ padding:0; max-width:none; }
 .duas-topo{ margin-top:1.2rem; }
 .nota-pastas{ margin:.2rem 0 2rem; }
-/* Docente: articulação entre o Caderno e os materiais de apoio (2026-12-30) */
-.artic{ margin-top:1.4rem; }
-.artic-centro h2{ font-family:"Bebas Neue",sans-serif; font-weight:400; font-size:1.1rem; letter-spacing:.12em; text-transform:uppercase; color:var(--petroleo); margin:0 0 .4rem; }
+/* Docente: articulação entre o Caderno e os materiais de apoio (revisado em 2026-12-30) */
+.artic{ --linha:#b9c4cf; --drop:1.4rem; margin-top:1.2rem; }
+.artic-centro h2{ margin:0 0 .75rem; }
 .mat-central{ background:var(--azul); border:0; border-top:5px solid var(--ouro); border-radius:14px; padding:.7rem .8rem .7rem 1.3rem; min-height:5.4rem; }
 .mat-central .nome{ color:#fff; font-size:1.2rem; }
 .mat-central .nome .d{ color:var(--texto-sobre-azul); font-size:.9rem; }
 .mat-central .word{ flex-basis:6.4rem; width:6.4rem; background:var(--ouro); border-color:var(--ouro); color:var(--azul); }
 .mat-central .word:hover{ background:#fff; border-color:#fff; color:var(--azul); }
 .mat-central a:focus-visible{ outline-color:var(--ouro); }
-.artic-haste{ width:2px; height:1.1rem; background:var(--azul); margin:0 auto; }
-.artic-rotulo{ text-transform:none; letter-spacing:0; width:max-content; max-width:100%; margin:0 auto; text-align:center; background:#fff; border:2px solid var(--azul); border-radius:999px; padding:.35rem 1.2rem; font-family:inherit; font-size:.95rem; font-weight:600; line-height:1.3; color:var(--azul); }
-.artic-rotulo span{ display:block; font-size:.8rem; font-weight:400; color:var(--cor-suave); }
-.artic-apoio{ --g:1rem; list-style:none; margin:0; padding:1.1rem 0 0; display:grid; grid-template-columns:repeat(4,1fr); gap:var(--g); position:relative; }
-.artic-apoio::before{ content:""; position:absolute; top:0; left:calc((100% - 3 * var(--g)) / 8); right:calc((100% - 3 * var(--g)) / 8); border-top:2px solid var(--azul); }
+.artic-haste{ width:2px; height:1.2rem; background:var(--linha); border-radius:2px; margin:0 auto; }
+.artic-rotulo{ text-transform:none; letter-spacing:0; width:max-content; max-width:100%; margin:0 auto; text-align:center; background:var(--cor-faixa); border:2px solid var(--linha); border-radius:999px; padding:.4rem 1.4rem; font-family:inherit; font-size:1.05rem; font-weight:700; line-height:1.3; color:var(--azul); }
+.artic-rotulo span{ display:block; font-size:.85rem; font-weight:400; color:var(--cor-suave); }
+.artic-apoio{ --g:1rem; list-style:none; margin:0; padding:var(--drop) 0 0; display:grid; grid-template-columns:repeat(4,1fr); gap:var(--g); position:relative; }
+.artic-apoio::before{ content:""; position:absolute; top:0; left:calc((100% - 3 * var(--g)) / 8 - 1px); right:calc((100% - 3 * var(--g)) / 8 - 1px); height:2px; background:var(--linha); border-radius:2px; }
 .artic-apoio .apoio{ position:relative; }
-.artic-apoio .apoio::before{ content:""; position:absolute; top:-1.1rem; left:50%; width:2px; height:1.1rem; background:var(--azul); }
+.artic-apoio .apoio::before{ content:""; position:absolute; top:calc(-1 * var(--drop)); left:50%; width:2px; height:var(--drop); transform:translateX(-50%); background:var(--linha); border-radius:2px; }
 .artic-apoio .apoio h3{ font-size:1.02rem; }
 @media (max-width:900px){
   .artic-haste{ margin-left:1.6rem; }
   .artic-rotulo{ margin-left:0; text-align:left; border-radius:14px; }
-  .artic-apoio{ grid-template-columns:1fr; margin-left:1.6rem; padding:1.1rem 0 0 1.4rem; border-left:2px solid var(--azul); }
+  .artic-apoio{ grid-template-columns:1fr; margin-left:1.6rem; padding:var(--drop) 0 0 1.4rem; }
   .artic-apoio::before{ display:none; }
-  .artic-apoio .apoio::before{ top:1.5rem; left:-1.4rem; width:1.4rem; height:2px; }
+  .artic-apoio .apoio::before{ top:1.5rem; left:-1.4rem; width:1.4rem; height:2px; transform:none; }
+  .artic-apoio .apoio::after{ content:""; position:absolute; left:-1.4rem; top:calc(-1 * var(--g)); bottom:0; width:2px; background:var(--linha); border-radius:2px; }
+  .artic-apoio .apoio:first-child::after{ top:calc(-1 * var(--drop)); }
+  .artic-apoio .apoio:last-child::after{ bottom:auto; height:calc(var(--g) + 1.5rem + 2px); }
 }
 /* Estudante: apresentação (2026-12-30) */
 .est-bloco{ margin-top:2.6rem; }
