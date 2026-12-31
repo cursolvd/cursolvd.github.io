@@ -27,21 +27,36 @@
 
   <main id="conteudo">
     <h1>Materiais do estudante</h1>
-    <p class="subtitulo">Os materiais do estudante levam o título <em>Visualização de Dados na Prática</em> e fazem parte do Curso de Letramento em Visualização de Dados. O Caderno reúne os conceitos e as práticas de apoio ao curso.</p>
+    <p class="subtitulo">Dados bem representados ajudam a entender problemas, sustentar decisões e comunicar resultados. Este curso desenvolve essa capacidade, do gráfico que alguém já fez ao dashboard que você constrói e apresenta. Os materiais levam o título <em>Visualização de Dados na Prática</em>.</p>
 
-    <h2>Materiais</h2>
-    <ul class="lista-materiais">
-      <li>
-        <div class="descricao">
-          <strong>Caderno de Práticas e Conceitos</strong>
-          <span>Conceitos, práticas e orientações de apoio ao curso. Versão 1, novembro de 2026.</span>
-        </div>
-        <div class="acoes"><a class="botao" href="https://drive.google.com/drive/folders/1WDR0_OMSrpPJziGV4NDvV-m8w_8JDc4B?usp=drive_link" target="_blank" rel="noopener" aria-label="Caderno de Práticas e Conceitos no Google Drive (abre em nova aba)">Abrir no Drive</a></div>
-      </li>
+    <h2>Material principal</h2>
+    <ul class="mats mats-lista">
+      <li><div class="mat"><a class="nome" href="https://drive.google.com/drive/folders/1WDR0_OMSrpPJziGV4NDvV-m8w_8JDc4B?usp=drive_link" target="_blank" rel="noopener"><span class="n">Caderno de Práticas e Conceitos</span><span class="vh"> (pasta no Google Drive, abre em nova aba)</span><span class="d">Conceitos, práticas e orientações de apoio ao curso. Abre a pasta no Drive.</span></a><a class="word pasta" href="https://drive.google.com/drive/folders/1WDR0_OMSrpPJziGV4NDvV-m8w_8JDc4B?usp=drive_link" target="_blank" rel="noopener" aria-label="Caderno de Práticas e Conceitos, abrir pasta no Drive (abre em nova aba)">Abrir pasta</a></div></li>
     </ul>
 
-    <h2>Datasets</h2>
-    <p>Os datasets usados nas atividades estão na página <a href="datasets.html">Datasets</a>. O professor informa quando cada um deve ser usado.</p>
+    <section class="est-bloco" aria-labelledby="t-capaz">
+      <p class="sobrerotulo">Ao final do curso</p>
+      <h2 id="t-capaz">O que você será capaz de fazer</h2>
+      <ul class="capaz">
+        <li class="comp m1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg><h3>Ler gráficos criticamente</h3><p>Identificar o que um gráfico mostra, como foi construído e o que pode distorcer.</p></li>
+        <li class="comp m1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><h3>Interpretar os dados</h3><p>Reconhecer padrões, tendências e anomalias e transformá-los em conclusões fundamentadas.</p></li>
+        <li class="comp m2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12.5l3 3 5-6"/></svg><h3>Escolher a visualização certa</h3><p>Decidir qual gráfico atende à pergunta, aos dados e ao público.</p></li>
+        <li class="comp m2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Construir um dashboard</h3><p>Montar, no Power BI, um painel claro, coerente e acessível.</p></li>
+        <li class="comp m3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><h3>Apresentar com clareza e ética</h3><p>Contar a história dos dados em dez minutos e justificar as suas escolhas.</p></li>
+      </ul>
+    </section>
+
+    <section class="est-bloco" aria-labelledby="t-dados">
+      <p class="sobrerotulo">Na prática</p>
+      <h2 id="t-dados">Dados reais, perguntas reais</h2>
+      <p class="intro-est">Você vai analisar dados abertos de áreas que se conectam à Engenharia e à tomada de decisão. O professor informa quando usar cada conjunto.</p>
+      <ul class="dados-reais">
+        <li><h3>Educação Superior no Norte</h3><p>Como se distribuem as instituições da região, por estado, rede e organização acadêmica?</p></li>
+        <li><h3>Acidentes nas Rodovias Federais</h3><p>Onde, quando e por que os acidentes acontecem, e com que gravidade?</p></li>
+        <li><h3>Energia na Siderurgia</h3><p>Como o consumo de energia de uma siderúrgica varia ao longo do dia, medido a cada 15 minutos?</p></li>
+      </ul>
+      <a class="botao" href="datasets.html">Ver os datasets</a>
+    </section>
 
     <div class="aviso" role="note">
       <p>Os Roteiros de Aprendizagem, os formulários e os modelos de cada atividade são entregues pelo professor da turma.</p>
@@ -52,7 +67,7 @@
     <div class="interno">
       <p>Como citar: VÁSQUEZ, F. G.; MENDONÇA, A. P. <strong>Curso de Letramento em Visualização de Dados</strong>: Produto Educacional. Manaus: IFAM, 2026. Disponível em: cursolvd.github.io.</p>
       <p>Licença: CC BY-NC 4.0 · Contato: <a href="mailto:fgvasquez@uea.edu.br">fgvasquez@uea.edu.br</a> · <a href="mailto:andrea.mendonca@ifam.edu.br">andrea.mendonca@ifam.edu.br</a></p>
-      <p>Versão 1 · 30/11/2026</p>
+      <p>Versão 1 · 30/12/2026</p>
     </div>
   </footer>
 </body>
