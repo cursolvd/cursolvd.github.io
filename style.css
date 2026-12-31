@@ -462,23 +462,23 @@ a.enc-pasta.vazia:hover .abrir{ background:var(--azul); color:#fff; }
 .mat-central .word{ flex-basis:6.4rem; width:6.4rem; background:var(--ouro); border-color:var(--ouro); color:var(--azul); }
 .mat-central .word:hover{ background:#fff; border-color:#fff; color:var(--azul); }
 .mat-central a:focus-visible{ outline-color:var(--ouro); }
-.artic-haste{ width:2px; height:1.2rem; background:var(--linha); border-radius:2px; margin:0 auto; }
+.artic-haste{ width:2px; height:1.2rem; background:var(--linha); margin:0 auto; }
 .artic-rotulo{ text-transform:none; letter-spacing:0; width:max-content; max-width:100%; margin:0 auto; text-align:center; background:var(--cor-faixa); border:2px solid var(--linha); border-radius:999px; padding:.4rem 1.4rem; font-family:inherit; font-size:1.05rem; font-weight:700; line-height:1.3; color:var(--azul); }
 .artic-rotulo span{ display:block; font-size:.85rem; font-weight:400; color:var(--cor-suave); }
 .artic-apoio{ --g:1rem; list-style:none; margin:0; padding:var(--drop) 0 0; display:grid; grid-template-columns:repeat(4,1fr); gap:var(--g); position:relative; }
-.artic-apoio::before{ content:""; position:absolute; top:0; left:calc((100% - 3 * var(--g)) / 8 - 1px); right:calc((100% - 3 * var(--g)) / 8 - 1px); height:2px; background:var(--linha); border-radius:2px; }
+.artic-apoio::before{ content:""; position:absolute; top:0; left:calc((100% - 3 * var(--g)) / 8 - 1px); right:calc((100% - 3 * var(--g)) / 8 - 1px); height:2px; background:var(--linha); }
 .artic-apoio .apoio{ position:relative; }
-.artic-apoio .apoio::before{ content:""; position:absolute; top:calc(-1 * var(--drop)); left:50%; width:2px; height:var(--drop); transform:translateX(-50%); background:var(--linha); border-radius:2px; }
+.artic-apoio .apoio::before{ content:""; position:absolute; top:calc(-1 * var(--drop) - 4px); left:50%; width:2px; height:calc(var(--drop) + 4px); transform:translateX(-50%); background:var(--linha); }
 .artic-apoio .apoio h3{ font-size:1.02rem; }
 @media (max-width:900px){
   .artic-haste{ margin-left:1.6rem; }
   .artic-rotulo{ margin-left:0; text-align:left; border-radius:14px; }
   .artic-apoio{ grid-template-columns:1fr; margin-left:1.6rem; padding:var(--drop) 0 0 1.4rem; }
   .artic-apoio::before{ display:none; }
-  .artic-apoio .apoio::before{ top:1.5rem; left:-1.4rem; width:1.4rem; height:2px; transform:none; }
-  .artic-apoio .apoio::after{ content:""; position:absolute; left:-1.4rem; top:calc(-1 * var(--g)); bottom:0; width:2px; background:var(--linha); border-radius:2px; }
-  .artic-apoio .apoio:first-child::after{ top:calc(-1 * var(--drop)); }
-  .artic-apoio .apoio:last-child::after{ bottom:auto; height:calc(var(--g) + 1.5rem + 2px); }
+  .artic-apoio .apoio::before{ top:1.5rem; left:calc(-1.4rem - 1px); width:calc(1.4rem + 1px); height:2px; transform:none; }
+  .artic-apoio .apoio::after{ content:""; position:absolute; left:calc(-1.4rem - 1px); top:calc(-1 * var(--g) - 4px); bottom:-1px; width:2px; background:var(--linha); }
+  .artic-apoio .apoio:first-child::after{ top:calc(-1 * var(--drop) - 4px); }
+  .artic-apoio .apoio:last-child::after{ bottom:auto; height:calc(var(--g) + 4px + 1.5rem + 2px); }
 }
 /* Estudante: apresentação (2026-12-30) */
 .est-bloco{ margin-top:2.6rem; }
